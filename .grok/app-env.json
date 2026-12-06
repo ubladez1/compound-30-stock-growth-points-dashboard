@@ -1,0 +1,9 @@
+{
+  "VITE_AUTH_ENABLED": "false",
+  "VITE_ADSENSE_CLIENT": "",
+  "VITE_ADSENSE_SLOT_BANNER": "",
+  "VITE_ADSENSE_SLOT_INLINE": "",
+  "deploy": {
+    "database": false
+  }
+}
