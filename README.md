@@ -1,8 +1,18 @@
+[![CI](https://github.com/ubladez1/compound-30-stock-growth-points-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/ubladez1/compound-30-stock-growth-points-dashboard/actions/workflows/ci.yml)
+
 # Compound 30
 
 A self-updating dashboard of the top 30 compounders in a ~570-name universe (S&P 500 plus liquid growers and BTC/ETH/LTC). It ranks names on 1-year, 3-year, 5-year, 10-year, and all-time annualized growth, and scores each horizon that compounds at more than 30% a year.
 
 **This is not investment advice.** Past compounding is not a forecast. The board is a screening tool, not a recommendation to buy or sell anything.
+
+## Preview
+
+The one-year board, then the score detail for a name. Prices in these shots came from a live refresh of the running app.
+
+![Compound 30 one-year board](docs/board.png)
+
+![Dell Technologies score detail](docs/stock-detail.png)
 
 ## Scoring
 
