@@ -10,10 +10,7 @@ build/
 *.log
 .DS_Store
 .vercel/
-.grok/*.log
-.grok/status
-.grok/references/
-.grok/skills/
+.grok/
 .project_id
 .github_repo
 screenshots/

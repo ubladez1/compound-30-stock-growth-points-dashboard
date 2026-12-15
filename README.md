@@ -66,7 +66,7 @@ Yahoo's spark/chart endpoint is an unofficial, no-key public feed. It can change
 
 ## Environment variables
 
-Copy `.env.example` and set these only if you want AdSense baked in at build time. `process.env` wins over `.grok/app-env.json`.
+Copy `.env.example` and set these only if you want AdSense baked in at build time. A local `.grok/app-env.json` is optional and gitignored; `process.env` wins when both are set.
 
 | Variable                   | Purpose                          |
 |----------------------------|----------------------------------|
